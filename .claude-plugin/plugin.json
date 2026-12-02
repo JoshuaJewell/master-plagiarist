@@ -1,7 +1,7 @@
 {
   "name": "master-plagiarist",
   "displayName": "Master Plagiarist",
-  "description": "Teaching aid: generates deliberately crude plagiarism collages from public-domain texts, with an answer key, so students and markers can practise spotting copied text.",
+  "description": "Generate blatant plagiarism collages from a library of 112 public-domain texts, with self-plagiarism in long pieces.",
   "version": "1.0.0",
   "author": { "name": "JoshuaJewell" },
   "license": "CC0-1.0",
