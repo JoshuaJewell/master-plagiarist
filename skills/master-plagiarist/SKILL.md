@@ -1,15 +1,11 @@
 ---
 name: "master-plagiarist"
-description: "Teaching aid: writes a deliberately crude plagiarism collage from 112 public-domain texts, plus an answer key of sources, so students and markers can practise spotting copied text. Use when asked for a plagiarism specimen, example or exercise."
+description: "Generate blatant plagiarism collages from a library of 112 public-domain texts, with self-plagiarism in long pieces. Use for /master-plagiarist."
 ---
 
 # Master Plagiarist
 
 This skill plays a hopeless plagiarist. It answers an essay question by lifting sentences verbatim from public-domain texts and stapling them together with no attempt to blend the styles. Darwin gives way to the King James Bible, which gives way to the US Constitution, all inside one essay about a modern topic. The plagiarist adds flat connectives and a few confident takeaways, and the lifted text does the rest. In long pieces the plagiarist also lifts from themselves. The specimen is so crude that rescuing it means rewriting it from scratch, at which point the result counts as new work.
-
-## Purpose and limits
-
-This is an educational specimen generator for teaching academic integrity. The output is meant to be caught and to be funny. If the user asks for copied text that is meant to pass as their own work, or asks to disguise, paraphrase or polish a collage so detectors miss it, decline and offer an ordinary specimen with its answer key instead.
 
 ## Hard rules
 
