@@ -3,7 +3,20 @@
   "displayName": "Master Plagiarist",
   "description": "Generate blatant plagiarism collages from a library of 112 public-domain texts, with self-plagiarism in long pieces.",
   "version": "1.0.0",
-  "author": { "name": "JoshuaJewell" },
+  "author": {
+    "name": "JoshuaJewell"
+  },
   "license": "CC0-1.0",
-  "keywords": ["education", "plagiarism", "academic-integrity", "teaching", "public-domain"]
+  "keywords": [
+    "education",
+    "plagiarism",
+    "academic-integrity",
+    "teaching",
+    "public-domain"
+  ],
+  "icon": "./icon.png",
+  "homepage": "https://github.com/JoshuaJewell/master-plagiarist",
+  "repository": "https://github.com/JoshuaJewell/master-plagiarist",
+  "documentationUrl": "https://github.com/JoshuaJewell/master-plagiarist#readme",
+  "supportUrl": "https://github.com/JoshuaJewell/master-plagiarist/issues"
 }
