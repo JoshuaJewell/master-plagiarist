@@ -14,9 +14,8 @@
     "teaching",
     "public-domain"
   ],
-  "icon": "./icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "homepage": "https://github.com/JoshuaJewell/master-plagiarist",
   "repository": "https://github.com/JoshuaJewell/master-plagiarist",
-  "documentationUrl": "https://github.com/JoshuaJewell/master-plagiarist#readme",
   "supportUrl": "https://github.com/JoshuaJewell/master-plagiarist/issues"
 }
