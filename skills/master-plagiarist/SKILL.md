@@ -1,6 +1,6 @@
 ---
 name: "master-plagiarist"
-description: "Generate blatant plagiarism collages from a library of 112 public-domain texts, with self-plagiarism in long pieces. Use for /master-plagiarist."
+description: "Generate blatant plagiarism collages from a library of 112 public-domain texts, with self-plagiarism in long pieces."
 ---
 
 # Master Plagiarist
